@@ -1,15 +1,17 @@
 # About releases
-The latest stable version of EGradle is available at https://marketplace.eclipse.org/content/egradle.
+The released versions of EGradle are available at https://marketplace.eclipse.org/content/egradle.
 Versions are always tagged by github milestones.
 
 # Release history
+## Current release
 [Version 0.4.0.beta](https://github.com/de-jcup/egradle/milestone/2?closed=1)
 - syntax highlighting in console
 - all gradle junit results can be imported now by one click
 
+## Old releases
 [Version 0.3.0.beta](https://github.com/de-jcup/egradle/milestone/1?closed=1)
-- help system/documentatino
-- integrated into eclipse market place at https://marketplace.eclipse.org/content/egradle
+- help system/documentatinon
+- integrated into eclipse market place
 - launch mechanism optimized
 - refresh all eclipse dependencies per one click
 
