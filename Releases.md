@@ -17,3 +17,8 @@ Versions are always tagged by github milestones.
 
 Version 0.2.0-0.1.0 alpha state, no milestons
 - base parts
+
+## Next planned release
+[Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=0)
+- improved launching possibilities
+- bugfixes
