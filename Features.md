@@ -10,4 +10,4 @@ _(see also [Launching](https://htmlpreview.github.io/?https://github.com/de-jcup
 ## Extra functions
 - Syntax highlighting in Console: Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are syntax highlighted in console 
 - One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh](https://htmlpreview.github.io/?https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
-- One click imports all existing gradle test results (junit) to junit view.
+- One click imports all existing gradle test results (junit) to junit view. _(see [JUnit-Integration)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html)_
