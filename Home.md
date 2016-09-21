@@ -8,5 +8,8 @@ EGradle does it in another way than other integrations:
 - EGradle ist more or less only a simple UI wrapper for gradle with some extra functions.
 - It shall be a simple bridge between eclipse and gradle.
 
+### What are the features of EGradle?
+Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Features#overview-of-egradle-features)
+
 ## Links
 [Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
