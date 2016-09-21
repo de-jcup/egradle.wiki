@@ -5,8 +5,9 @@ EGradle supports own launch configurations where you can
 - Define tasks to execute
 - Setup system properties, gradle parameters and special environment settings if necessary
 It's the same setup as normal java launch configurations etc. At execution time the output is shown in console
+_(see also [Launching](https://htmlpreview.github.io/?https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/user_guide/launch_gradle.html))_
 
 ## Extra functions
-- Syntax highlighting in Console: Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are syntax highlighted in console
-- One click updates all eclipse dependencies + refreshes workspace
+- Syntax highlighting in Console: Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are syntax highlighted in console 
+- One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh](https://htmlpreview.github.io/?https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
 - One click imports all existing gradle test results (junit) to junit view.
