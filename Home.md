@@ -12,5 +12,5 @@ EGradle does it in another way than other integrations:
 ### What are the features of EGradle?
 Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Features#overview-of-egradle-features)
 
-## Links
-[Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
+### What has changed between releases, whats new ?
+Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
