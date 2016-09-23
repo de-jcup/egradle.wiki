@@ -21,4 +21,6 @@ Version 0.2.0-0.1.0 alpha state, no milestons
 ## Next planned release
 [Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=0)
 - improved launching possibilities
+- run as ... 'EGradle Junit Test' now possible
+- gradle execution can be customized in preferences + validated
 - bugfixes
