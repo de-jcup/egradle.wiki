@@ -22,5 +22,9 @@ Version 0.2.0-0.1.0 alpha state, no milestons
 [Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=0)
 - improved launching possibilities
 - run as ... 'EGradle Junit Test' now possible
-- gradle execution can be customized in preferences + validated
+- gradle execution can now be customized in preferences + validated.
+  There exists also pre configured settings for linux and windowsw
+  Default setup for eclipse is now automatically os specific configured 
 - bugfixes
+- removed dependency to bash
+
