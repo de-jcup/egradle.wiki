@@ -4,7 +4,7 @@ Versions are always tagged by github milestones.
 
 # Release history
 ## Current release
-[Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=0)
+[Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=1)
 - improved launching possibilities
 - run as ... 'EGradle Junit Test' now possible
 - gradle execution can now be customized in preferences + validated.
