@@ -4,11 +4,19 @@ Versions are always tagged by github milestones.
 
 # Release history
 ## Current release
+[Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=0)
+- improved launching possibilities
+- run as ... 'EGradle Junit Test' now possible
+- gradle execution can now be customized in preferences + validated.
+  There exists also pre configured settings for linux and windowsw
+  Default setup for eclipse is now automatically os specific configured 
+- bugfixes
+- removed dependency to bash
+## Old releases
 [Version 0.4.0.beta](https://github.com/de-jcup/egradle/milestone/2?closed=1)
 - syntax highlighting in console
 - all gradle junit results can be imported now by one click
 
-## Old releases
 [Version 0.3.0.beta](https://github.com/de-jcup/egradle/milestone/1?closed=1)
 - help system/documentatinon
 - integrated into eclipse market place
@@ -19,12 +27,5 @@ Version 0.2.0-0.1.0 alpha state, no milestons
 - base parts
 
 ## Next planned release
-[Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=0)
-- improved launching possibilities
-- run as ... 'EGradle Junit Test' now possible
-- gradle execution can now be customized in preferences + validated.
-  There exists also pre configured settings for linux and windowsw
-  Default setup for eclipse is now automatically os specific configured 
-- bugfixes
-- removed dependency to bash
+[Version 0.6.0.beta](https://github.com/de-jcup/egradle/milestone/4?closed=0)
 
