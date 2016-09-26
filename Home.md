@@ -1,5 +1,8 @@
 # Welcome to the egradle wiki!
 
+## In a nutshell
+EGradle is a lightweight gradle integration for eclipse
+
 ## FAQ
 ### Why egradle?
 There are other gradle integrations for eclipse (Gradle IDE, Buildship, ...). So why just another one?
