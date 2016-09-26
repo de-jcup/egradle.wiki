@@ -11,7 +11,7 @@ Versions are always tagged by github milestones.
   There exists also pre configured settings for linux and windowsw
   Default setup for eclipse is now automatically os specific configured 
 - bugfixes
-- removed dependency to bash
+- removed fix dependency to bash + gradle wrapper
 ## Old releases
 [Version 0.4.0.beta](https://github.com/de-jcup/egradle/milestone/2?closed=1)
 - syntax highlighting in console
