@@ -4,6 +4,12 @@ Versions are always tagged by github milestones.
 
 # Release history
 ## Current release
+[Version 0.6.0.beta](https://github.com/de-jcup/egradle/milestone/4?closed=1)
+- Virtual root project support
+- Markers to identify gradle sub projects
+- Bugfixes
+
+## Old releases
 [Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=1)
 - improved launching possibilities
 - run as ... 'EGradle Junit Test' now possible
@@ -13,7 +19,6 @@ Versions are always tagged by github milestones.
 - bugfixes
 - removed fix dependency to bash + gradle wrapper
 
-## Old releases
 [Version 0.4.0.beta](https://github.com/de-jcup/egradle/milestone/2?closed=1)
 - syntax highlighting in console
 - all gradle junit results can be imported now by one click
@@ -28,5 +33,5 @@ Version 0.2.0-0.1.0 alpha state, no milestons
 - base parts
 
 ## Next planned release
-[Version 0.6.0.beta](https://github.com/de-jcup/egradle/milestone/4?closed=0)
+[Version 0.7.0.beta](https://github.com/de-jcup/egradle/milestone/5?closed=0)
 
