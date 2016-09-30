@@ -19,8 +19,8 @@ Versions are always tagged by github milestones.
 - improved launching possibilities
 - run as ... 'EGradle Junit Test' now possible
 - gradle execution can now be customized in preferences + validated.
-  There exists also pre configured settings for linux and windowsw
-  Default setup for eclipse is now automatically os specific configured 
+  There exists also pre configured settings for Linux/Mac and Windows. 
+  Default setup for eclipse is now automatically OS specific configured 
 - bugfixes
 - removed fix dependency to bash + gradle wrapper
 
