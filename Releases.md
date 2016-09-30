@@ -4,12 +4,17 @@ Versions are always tagged by github milestones.
 
 # Release history
 ## Current release
+[Version 0.6.1.beta](https://github.com/de-jcup/egradle/milestone/6?closed=1)
+- Bugfixes
+- Minor changes
+
+## Old releases
+
 [Version 0.6.0.beta](https://github.com/de-jcup/egradle/milestone/4?closed=1)
 - Virtual root project support
 - Markers to identify gradle sub projects
 - Bugfixes
 
-## Old releases
 [Version 0.5.0.beta](https://github.com/de-jcup/egradle/milestone/3?closed=1)
 - improved launching possibilities
 - run as ... 'EGradle Junit Test' now possible
