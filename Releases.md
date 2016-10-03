@@ -4,11 +4,15 @@ Versions are always tagged by github milestones.
 
 # Release history
 ## Current release
+[Version 0.7.0.beta](https://github.com/de-jcup/egradle/milestone/5?closed=1)
+- Bugfixes
+- Junit Integration improved (Single Test files + Single test methods)
+- Junit Ingtegration now optional (can be deselected on installation time)
+
+## Old releases
 [Version 0.6.1.beta](https://github.com/de-jcup/egradle/milestone/6?closed=1)
 - Bugfixes
 - Minor changes
-
-## Old releases
 
 [Version 0.6.0.beta](https://github.com/de-jcup/egradle/milestone/4?closed=1)
 - Virtual root project support
@@ -38,5 +42,5 @@ Version 0.2.0-0.1.0 alpha state, no milestons
 - base parts
 
 ## Next planned release
-[Version 0.7.0.beta](https://github.com/de-jcup/egradle/milestone/5?closed=0)
+[Version 0.8.0.beta](https://github.com/de-jcup/egradle/milestone/7?closed=0)
 
