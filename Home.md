@@ -19,6 +19,5 @@ Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Fea
 Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
 
 ### What restrictions has EGradle?
-- Only one current gradle root project
-- Renaming 
-If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
+- Only one active gradle root project possible at same time
+- If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
