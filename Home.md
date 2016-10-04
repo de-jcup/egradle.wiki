@@ -18,6 +18,10 @@ Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Fea
 ### What has changed between releases, what's new ?
 Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
 
+### What does it need to run?
+- Eclipse Neon
+- Java 8
+
 ### What restrictions has EGradle?
 - Only one active gradle root project possible at same time
 - If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
