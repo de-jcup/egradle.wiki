@@ -10,6 +10,6 @@ _(see also [Launching](https://htmlpreview.github.io/?https://github.com/de-jcup
 ## Extra functions
 - Root project support _(see [Virtual root project)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html)_
 - One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh](https://htmlpreview.github.io/?https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
-- JUnit tests can be directly executed by gradle inside IDE with atomatic import into JUnit View. Also all current existing JUnit-Report results can be imported by one single click _(see [JUnit-Integration)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html)_
+- JUnit tests can be directly executed by gradle inside IDE with automatic import into JUnit View. Also all current existing JUnit-Report results can be imported by one single click _(see [JUnit-Integration)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html)_
 - Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are color highlighted in console
-- Eclipse projects being part of current selected gradle root project are decorated with a gradle icon
+- Eclipse project decoration: All projects which are contained in current selected gradle root project will be decorated with gradle icons _(see [Project-Decoration)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/project-decoration.html)_
