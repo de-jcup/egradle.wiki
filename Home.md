@@ -21,3 +21,4 @@ Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Relea
 ### What restrictions has EGradle?
 - Only one active gradle root project possible at same time
 - If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
+- If you rename tests or test methods your 'EGradle Junit Test' configuration will not work anymore and a new one will be auto created. You have to remove the remaining 'zombie' test launch configurations by your own.
