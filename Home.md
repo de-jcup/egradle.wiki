@@ -4,7 +4,7 @@
 EGradle is a lightweight, fast and comfortable gradle integration for eclipse
 
 ## FAQ
-### Why egradle?
+### Why EGradle?
 There are other gradle integrations for eclipse (Gradle IDE, Buildship, ...). So why just another one?
 EGradle does it in another way than other integrations:
 - Console world and eclipse are same: No special imports necessary, no additional classpath behaviours, eclipse natures etc. Just plain gradle usage.
@@ -17,3 +17,8 @@ Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Fea
 
 ### What has changed between releases, what's new ?
 Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
+
+### What restrictions has EGradle?
+- Only one current gradle root project
+- Renaming 
+If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
