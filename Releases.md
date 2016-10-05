@@ -5,7 +5,7 @@ Versions are always tagged by github milestones.
 # Release history
 ## Current release
 [Version 0.7.2.beta](https://github.com/de-jcup/egradle/milestone/9?closed=1)
-- Virtual root project supports shows now git information of root project parts
+- Virtual root project shows now git information of root project parts
 - Documentation updated
 
 ## Old releases
