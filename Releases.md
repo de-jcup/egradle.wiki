@@ -4,11 +4,15 @@ Versions are always tagged by github milestones.
 
 # Release history
 ## Current release
+[Version 0.7.3.beta](https://github.com/de-jcup/egradle/milestone/10?closed=1)
+- Bugfix 
+- Documentation updated
+
+## Old releases
 [Version 0.7.2.beta](https://github.com/de-jcup/egradle/milestone/9?closed=1)
 - Virtual root project shows now git information of root project parts
 - Documentation updated
 
-## Old releases
 [Version 0.7.1.beta](https://github.com/de-jcup/egradle/milestone/8?closed=1)
 - Bugfixes, minor changes
 
