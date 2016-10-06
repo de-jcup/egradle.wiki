@@ -1,7 +1,7 @@
 ## Documentation
 Inside EGradle a complete eclipse help is contained.
 
-> You can view the parts of the [eclipse helpf of master branch](http://htmlpreview.github.io/?https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/toc.html) online. Only external links (e.g. to gradle website ) are not working - because of html preview of github.
+> If you are couriuos you can show a [preview](http://htmlpreview.github.io/?https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/toc.html) of the current eclipse help on master branch (development).  External links (e.g. to gradle website ) are not working in the html preview.
 
 ## Videos
 There exists also a [tutorial playlist at YouTube](https://www.youtube.com/playlist?list=PLnO8pgGpD7DlvsszAIjM26_2_0B9VJV4n).
