@@ -1,5 +1,8 @@
 # Overview of EGradle features
-## Launch mechanism
+## Execute Gradle tasks
+### Use Quick launch dialog
+When pressing `CTRL+SHIFT+#` a quick launch dialog appears, where you can execute simple tasks directly. 
+### Launch configurations
 EGradle supports own launch configurations where you can 
 - Define wanted subproject (optional)
 - Define tasks to execute
