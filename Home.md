@@ -1,5 +1,5 @@
-# Welcome to the EGradle wiki!
-
+![EGradle Banner Image](https://github.com/de-jcup/egradle/blob/master/egradle-plugin-main/html/images/egradle-banner_128x128.png?raw=true)
+# Welcome to EGradle Wiki   
 ## In a nutshell
 EGradle is a lightweight, fast and comfortable gradle integration for eclipse
 
