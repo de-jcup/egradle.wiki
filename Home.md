@@ -1,4 +1,4 @@
-# Welcome to the egradle wiki!
+# Welcome to the EGradle wiki!
 
 ## In a nutshell
 EGradle is a lightweight, fast and comfortable gradle integration for eclipse
