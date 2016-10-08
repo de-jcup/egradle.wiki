@@ -55,4 +55,8 @@ Version 0.2.0-0.1.0 alpha state, no milestons
 
 ## Next planned release
 [Version 0.8.0.beta](https://github.com/de-jcup/egradle/milestone/7?closed=0)
-
+- Quick launch feature added
+- Virtual root project handles add new files/folder and remove of linked files/folders in root folder
+- Icons changed
+- Console highlighting extended
+- Bugfixes, minor changes
