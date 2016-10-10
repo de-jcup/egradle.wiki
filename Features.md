@@ -12,10 +12,6 @@ It's the same setup as normal java launch configurations etc. At execution time 
 
 _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/launch_gradle.html))_
 
-## JUnit Integration
-EGradle is able to execute JUnit-Tests, tests are shown in junit view
-_(see [JUnit Integration help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html))_
-
 ## Extra functions
 - Virtual root project support _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
 - One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
