@@ -14,6 +14,7 @@ _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradl
 
 ## JUnit Integration
 EGradle is able to execute JUnit-Tests, tests are shown in junit view
+_(see [JUnit Integration help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html))_
 
 ## Extra functions
 - Virtual root project support _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
