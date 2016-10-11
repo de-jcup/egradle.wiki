@@ -1,10 +1,10 @@
 ## Documentation
 Inside EGradle a complete eclipse help is contained.
 
+> If you are couriuos you can show a [preview](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/toc.html) of the current eclipse help on master branch (development).  External links (e.g. to gradle website ) are not working in the html preview.
+
 ## Frequently asked questions
 Please look at the [FAQ](https://github.com/de-jcup/egradle/wiki/FAQ) page
-
-> If you are couriuos you can show a [preview](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/toc.html) of the current eclipse help on master branch (development).  External links (e.g. to gradle website ) are not working in the html preview.
 
 ## Videos
 There exists also a [tutorial playlist at YouTube](https://www.youtube.com/playlist?list=PLnO8pgGpD7DlvsszAIjM26_2_0B9VJV4n).
