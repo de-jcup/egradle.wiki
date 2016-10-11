@@ -3,5 +3,8 @@
 ## In a nutshell
 EGradle is a lightweight, fast and comfortable gradle integration for eclipse
 
+### What are the features of EGradle?
+Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Features#overview-of-egradle-features)
+
 ## Frequently asked questions
-Please look at the[FAQ](https://github.com/de-jcup/egradle/wiki/FAQ) page
+Please look at the [FAQ](https://github.com/de-jcup/egradle/wiki/FAQ) page
