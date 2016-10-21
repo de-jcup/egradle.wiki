@@ -11,11 +11,14 @@ For more specialized or recurring task executions, EGradle supports own launch c
 It's the same setup as normal java launch configurations etc. At execution time the output is shown in console
 
 _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/launch_gradle.html))_
-
-## Extra functions
-- Virtual root project support _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
-- One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
+## Execute JUnit tests
 - JUnit tests can be directly executed by gradle inside IDE with automatic import into JUnit View. Also all current existing JUnit-Report results can be imported by one single click _(see [JUnit-Integration help page)](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html))_
+
+## Gradle multi project integration
+- Via "Virtual root project" the gap to root project parts is closed _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
+
+## Other functions
+- One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
 - Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are color highlighted in console
 - Simple Gradle editor _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
 - Eclipse project decoration: All projects which are contained in current selected gradle root project will be decorated with gradle icons
