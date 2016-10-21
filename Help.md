@@ -1,7 +1,7 @@
 ## Documentation
 Inside EGradle a complete eclipse help is contained.
 
-> If you are couriuos you can show a <a href="https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/toc.html" target="_blank">preview</a> of the current eclipse help on master branch (development).  External links (e.g. to gradle website ) are not working in the html preview.
+> If you are couriuos you can show a [preview](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/toc.html) of the current eclipse help on master branch (development).  External links (e.g. to gradle website ) are not working in the html preview.
 
 ## Frequently asked questions
 Please look at the [FAQ](https://github.com/de-jcup/egradle/wiki/FAQ) page
