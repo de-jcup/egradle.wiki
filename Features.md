@@ -18,6 +18,12 @@ _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradl
 - Via "Virtual root project" the gap to root project parts is closed _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
 - You can work on single gradle projects too, but the main focus of EGradle is to work on multi projects
 
+## Validation
+### Console output validation
+Compile and evaluation errors shown in gradle console output are marked as problems with description
+_(see [Output validation help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/validation.html#output_validation))_
+
+
 ## Other functions
 - One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
 - Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are color highlighted in console
