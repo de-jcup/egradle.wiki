@@ -3,11 +3,13 @@ There are other gradle integrations for Eclipse (Gradle IDE, Buildship, ...). So
 EGradle does it in another way than other integrations:
 - Console world and Eclipse world are same.
 No special imports necessary, no additional classpath behaviours, eclipse natures etc. Just plain gradle usage. Your are always able to call gradle with "cleanEclipse eclipse" and import the generated eclipse project descriptons
+- Comes with an editor + working outline view
 - EGradle ist more or less a simple UI wrapper for gradle with some extra functions.
 - It is a bridge between eclipse and console but the main logic is still inside gradle
-- Still lightweight: no trying to parse/analyze gradle scripts. If you want to know which task you can execute please call "tasks" by quick launch
+- Still lightweight: no trying to analyze gradle scripts. If you want to know which task you can execute please call "tasks" by quick launch
 - Reusing existing views, concepts and integrations - e.g. Junit test results are shown in Junit View
 - Uses KISS pattern (keep it simple stupid) in conjuction with being fast and comfortable
+
 
 ### What are the features of EGradle?
 Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Features#overview-of-egradle-features)
