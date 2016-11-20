@@ -1,4 +1,7 @@
 # Overview of EGradle features
+## Gradle editor 
+EGradle contains an Editor with syntax highlighting, outline view and parse error handling
+_(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
 ## Execute Gradle tasks
 ### Quick launch dialog
 When pressing `CTRL+SHIFT+#` a quick launch dialog appears, where you can execute simple tasks directly. 
@@ -29,5 +32,4 @@ _(see [Import projects help page](https://rawgit.com/de-jcup/egradle/master/egra
 ## Other functions
 - One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
 - Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are color highlighted in console
-- Simple Gradle editor _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
 - Eclipse project decoration: All projects which are contained in current selected gradle root project will be decorated with gradle icons
