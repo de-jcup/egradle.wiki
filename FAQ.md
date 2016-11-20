@@ -28,6 +28,9 @@ EGradle is under Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0)
 - Check your proxy configurations working (simply try to open Eclipse Marketplace integration, when it works fine, otherwise change your proxy settings in preferences)
 - Search for 'egradle' inside Eclipse Marketplace - look at the announced version. If it has a higher version number than your installed one, normally a Help->Check for updates should install the update. If this does not work, please uninstall EGradle (Help->Installation Details->Installed Software + select "EGradle" + Uninstall...) and do a fresh install in Eclipse Marketplace
 
+### Why does the editor only show syntax errors on the fly but compile and evaluation errors only on gradle executions?
+EGradle editor parses its document and handles parser errors on the fly. But compile or evaluations errors depends on runtime environment (gradle, groovy, OS). This can only handled correctly by calling real gradle. So if you want this benefits, simply call your gradle commands from EGradle UI and compile / evaluation errors will appear in editor as well.
+
 ### What restrictions has EGradle?
 - Only one active gradle root project possible at same time
 - If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
