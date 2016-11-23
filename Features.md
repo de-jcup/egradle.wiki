@@ -1,6 +1,10 @@
 # Overview of EGradle features
 ## Gradle editor 
-EGradle contains an Editor with syntax highlighting, outline view and parse error handling
+EGradle contains an Editor with 
+- syntax highlighting, 
+- outline view and 
+- parse error handling
+
 _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
 ## Execute Gradle tasks
 ### Quick launch dialog
