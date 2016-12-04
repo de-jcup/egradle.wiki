@@ -21,10 +21,10 @@ There exists also a [tutorial playlist at YouTube](https://www.youtube.com/playl
 [![Howto use editor outline feature](https://img.youtube.com/vi/ywMiPeFKBRQ/0.jpg)](https://www.youtube.com/watch?v=ywMiPeFKBRQ)
 
 ### Parse error handling
-[![Parse error handling done by EGradle Editor(https://img.youtube.com/vi/cAXLR29aMKc/0.jpg)](https://www.youtube.com/watch?v=cAXLR29aMKc)
+[![Parse error handling done by EGradle Editor](https://img.youtube.com/vi/cAXLR29aMKc/0.jpg)](https://www.youtube.com/watch?v=cAXLR29aMKc)
 
 ### Virtual root project
-[![Virtual root project feature(https://img.youtube.com/vi/NM_8cePJGiI/0.jpg)](https://www.youtube.com/watch?v=NM_8cePJGiI)
+[![Virtual root project feature](https://img.youtube.com/vi/NM_8cePJGiI/0.jpg)](https://www.youtube.com/watch?v=NM_8cePJGiI)
 
 ###  Compile and evaluation error validation
-[![ Compile and evaluation error validation feature(https://img.youtube.com/vi/J1_HEmAWOe0/0.jpg)](https://www.youtube.com/watch?v=J1_HEmAWOe0)
+[![ Compile and evaluation error validation feature](https://img.youtube.com/vi/J1_HEmAWOe0/0.jpg)](https://www.youtube.com/watch?v=J1_HEmAWOe0)
