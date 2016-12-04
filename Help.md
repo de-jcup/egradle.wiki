@@ -25,3 +25,6 @@ There exists also a [tutorial playlist at YouTube](https://www.youtube.com/playl
 
 ### Virtual root project
 [![Virtual root project feature(https://img.youtube.com/vi/NM_8cePJGiI/0.jpg)](https://www.youtube.com/watch?v=NM_8cePJGiI)
+
+###  Compile and evaluation error validation
+[![ Compile and evaluation error validation feature(https://img.youtube.com/vi/J1_HEmAWOe0/0.jpg)](https://www.youtube.com/watch?v=J1_HEmAWOe0)
