@@ -20,4 +20,6 @@ There exists also a [tutorial playlist at YouTube](https://www.youtube.com/playl
 ### Editor outline
 [![Howto use editor outline feature](https://img.youtube.com/vi/ywMiPeFKBRQ/0.jpg)](https://www.youtube.com/watch?v=ywMiPeFKBRQ)
 
+### Parse error handling
+[![Parse error handling done by EGradle Editor(https://img.youtube.com/vi/ywMiPeFKBRQ/0.jpg)](https://www.youtube.com/watch?v=cAXLR29aMKc)
 
