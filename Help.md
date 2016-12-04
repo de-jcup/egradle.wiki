@@ -17,5 +17,7 @@ There exists also a [tutorial playlist at YouTube](https://www.youtube.com/playl
 ### How to setup EGradle and import a gradle multiproject
 [![How to setup EGradle and import a gradle multiproject](https://img.youtube.com/vi/wS1iTanzRPo/0.jpg)](https://www.youtube.com/watch?v=wS1iTanzRPo)
 
+### Editor outline
+[![Howto use editor outline feature](https://img.youtube.com/vi/ywMiPeFKBRQ/0.jpg)](https://www.youtube.com/watch?v=ywMiPeFKBRQ)
 
 
