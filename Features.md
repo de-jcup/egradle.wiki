@@ -6,7 +6,7 @@
 EGradle contains an Editor with 
 - Syntax highlighting, 
 - Outline view and 
-- Quick outline view
+- Quick outline
 - Bracket switching
 - Linking to other gradle files
 - Parse error handling
