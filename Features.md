@@ -6,6 +6,9 @@
 EGradle contains an Editor with 
 - Syntax highlighting, 
 - Outline view and 
+- Quick outline view
+- Bracket switching
+- Linking to other gradle files
 - Parse error handling
 
 _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
