@@ -7,7 +7,7 @@ Inside EGradle a complete eclipse help is contained.
 Please look at the [FAQ](https://github.com/de-jcup/egradle/wiki/FAQ) page
 
 ## HowTo Videos
-There is a EGradle tutorial playlist at YouTube:
+There is a [tutorial playlist](https://www.youtube.com/playlist?list=PLnO8pgGpD7DlvsszAIjM26_2_0B9VJV4n) at YouTube:
 
 [![EGradle tutorial playlist at YouTube](https://img.youtube.com/vi/cAXLR29aMKc/0.jpg)](https://www.youtube.com/playlist?list=PLnO8pgGpD7DlvsszAIjM26_2_0B9VJV4n)
 
