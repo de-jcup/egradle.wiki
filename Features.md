@@ -4,7 +4,7 @@
 
 ## Gradle editor 
 EGradle contains an Editor with 
-- Syntax highlighting, 
+- Syntax highlighting (customizable)
 - Outline view and 
 - Quick outline
 - Bracket switching
@@ -46,3 +46,4 @@ _(see [Import projects help page](https://rawgit.com/de-jcup/egradle/master/egra
 - One click updates all eclipse dependencies + refreshes workspace _(see [Eclipse refresh help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/refresh_complete_workspace.html))_
 - Keywords like 'BUILD SUCCESSFUL' or 'BUILD FAILED' etc. are color highlighted in console
 - Eclipse project decoration: All projects which are contained in current selected gradle root project will be decorated with gradle icons
+- Auto derived build folder feature
