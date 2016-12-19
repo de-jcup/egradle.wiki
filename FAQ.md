@@ -35,3 +35,9 @@ EGradle editor parses its document and handles parser errors on the fly. But com
 - Only one active gradle root project possible at same time
 - If you rename your gradle sub projects the launch configurations will not be renamed automatically. Simply change the project names in your launch configurations manually. Because EGradle is lightweight this is a trade off.
 - If you rename tests or test methods your 'EGradle Junit Test' configuration will not work anymore and a new one will be auto created. You have to remove the remaining 'zombie' test launch configurations by your own.
+
+### Where can I get informed when a new version is available?
+- [RSS Feed](https://gplusrss.com/rss/feed/09ab66f533797833ec666926e2659fa65857a22cf4115)
+- [Google+](https://plus.google.com/u/0/collection/s8j0ME) 
+- [YouTube tutorial playlist](https://www.youtube.com/playlist?list=PLnO8pgGpD7DlvsszAIjM26_2_0B9VJV4n)
+
