@@ -10,7 +10,6 @@ No special imports necessary, no additional classpath behaviours, eclipse nature
 - Reusing existing views, concepts and integrations - e.g. Junit test results are shown in Junit View
 - Uses KISS pattern (keep it simple stupid) in conjuction with being fast and comfortable
 
-
 ### What are the features of EGradle?
 Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Features#overview-of-egradle-features)
 
@@ -28,7 +27,7 @@ EGradle is under Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0)
 - Check your proxy configurations working (simply try to open Eclipse Marketplace integration, when it works fine, otherwise change your proxy settings in preferences)
 - Search for 'egradle' inside Eclipse Marketplace - look at the announced version. If it has a higher version number than your installed one, normally a Help->Check for updates should install the update. If this does not work, please uninstall EGradle (Help->Installation Details->Installed Software + select "EGradle" + Uninstall...) and do a fresh install in Eclipse Marketplace
 
-### Eclipse update results in "No repository found containing..."
+### Eclipse update results in "No repository found containing..." - how can I fix this?
 Former update URL https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-updatesite/
 has some technical problems. 
 To avoid this and to increase performance, a new update site was established with version 1.2.1: https://dl.bintray.com/de-jcup/egradle/ . Update site is changed at eclipse marketplace. If you have
