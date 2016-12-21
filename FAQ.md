@@ -28,6 +28,14 @@ EGradle is under Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0)
 - Check your proxy configurations working (simply try to open Eclipse Marketplace integration, when it works fine, otherwise change your proxy settings in preferences)
 - Search for 'egradle' inside Eclipse Marketplace - look at the announced version. If it has a higher version number than your installed one, normally a Help->Check for updates should install the update. If this does not work, please uninstall EGradle (Help->Installation Details->Installed Software + select "EGradle" + Uninstall...) and do a fresh install in Eclipse Marketplace
 
+### Eclipse update results in "No repository found containing..."
+Former update URL https://raw.githubusercontent.com/de-jcup/egradle/master/egradle-updatesite/
+has some technical problems. 
+To avoid this and to increase performance, a new update site was established with version 1.2.1: https://dl.bintray.com/de-jcup/egradle/ . Update site is changed at eclipse marketplace. If you have
+such problems, either update your "Available Software Sites" entry for EGradle, or do an uninstallation of EGradle and
+install fresh from eclipse marketplace.
+
+
 ### Why does the editor only show syntax errors on the fly but compile and evaluation errors only on gradle executions?
 EGradle editor parses its document and handles parser errors on the fly. But compile or evaluations errors depends on runtime environment (gradle, groovy, OS). This can only handled correctly by calling real gradle. So if you want this benefits, simply call your gradle commands from EGradle UI and compile / evaluation errors will appear in editor as well.
 
