@@ -23,6 +23,9 @@ Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Relea
 ### Which License has EGradle?
 EGradle is under Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0)
 
+### I see no build folder - wher is it?
+You must execute a gradle task before, so build folders will be created. If build folders are not shown after task is done, the project has to be refreshed manually.
+
 ### I get no updates from Eclipse Marketplace - how can I fix this?
 - Check your proxy configurations working (simply try to open Eclipse Marketplace integration, when it works fine, otherwise change your proxy settings in preferences)
 - Search for 'egradle' inside Eclipse Marketplace - look at the announced version. If it has a higher version number than your installed one, normally a Help->Check for updates should install the update. If this does not work, please uninstall EGradle (Help->Installation Details->Installed Software + select "EGradle" + Uninstall...) and do a fresh install in Eclipse Marketplace
@@ -37,6 +40,9 @@ install fresh from eclipse marketplace.
 
 ### Why does the editor only show syntax errors on the fly but compile and evaluation errors only on gradle executions?
 EGradle editor parses its document and handles parser errors on the fly. But compile or evaluations errors depends on runtime environment (gradle, groovy, OS). This can only handled correctly by calling real gradle. So if you want this benefits, simply call your gradle commands from EGradle UI and compile / evaluation errors will appear in editor as well.
+
+### I am interested into EGradle editor but I am using another IDE
+With EGradle 2.0 the editor will become available also as standalone eclipse feature, so it can be used also by other eclipse integrations as well. There will be also some API to adopt on special features -e.g. variable resolving for linking to files.
 
 ### What restrictions has EGradle?
 - Only one active gradle root project possible at same time
