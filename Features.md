@@ -5,11 +5,12 @@
 ## Gradle editor 
 EGradle contains an Editor with 
 - Syntax highlighting (customizable)
-- Outline view and 
-- Quick outline
-- Bracket switching
-- Linking to other gradle files
+- Outline view and Quick outline
+- Code completion and tooltips
+- Bracket switching, bracket auto closing
+- Hyperlinking to other gradle files, URLs and also Java and Groovy types
 - Parse error handling
+
 
 _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
 ## Execute Gradle tasks
