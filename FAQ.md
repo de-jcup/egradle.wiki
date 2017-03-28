@@ -53,4 +53,5 @@ With EGradle 2.0 the editor will become available also as standalone eclipse fea
 - [RSS Feed](https://gplusrss.com/rss/feed/09ab66f533797833ec666926e2659fa65857a22cf4115)
 - [Google+](https://plus.google.com/u/0/collection/s8j0ME) 
 - [YouTube tutorial playlist](https://www.youtube.com/playlist?list=PLnO8pgGpD7DlvsszAIjM26_2_0B9VJV4n)
+- Call "Check for updates" in your eclipse installation or open the Eclipse market place 
 
