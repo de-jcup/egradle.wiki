@@ -10,6 +10,7 @@ EGradle contains an Editor with
 - Bracket switching, bracket auto closing
 - Hyperlinking to other gradle files, URLs and also Java and Groovy types
 - Parse error handling
+- ...
 
 
 _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
