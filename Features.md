@@ -6,8 +6,9 @@
 ## Gradle editor 
 EGradle contains an Editor with 
 - Syntax highlighting (customizable)
-- Outline view and Quick outline
-- Code completion and tooltips
+- Outline view and Quick outline -
+  [see YouTube video 1](https://www.youtube.com/watch?v=mVWPi5S4J3I) and [video 2](https://www.youtube.com/watch?v=ywMiPeFKBRQ)
+- Code completion and tooltips - [see YouTube video](https://www.youtube.com/watch?v=Aq1YvbGFeG0)
 - Bracket switching, bracket auto closing
 - Hyperlinking to other gradle files, URLs and also Java and Groovy types
 - Parse error handling
@@ -29,10 +30,13 @@ It's the same setup as normal java launch configurations etc. At execution time 
 _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/launch_gradle.html))_
 ## Execute JUnit tests
 - JUnit tests can be directly executed by gradle inside IDE with automatic import into JUnit View. Also all current existing JUnit-Report results can be imported by one single click _(see [JUnit-Integration help page)](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html))_
+ 
+  You can also look at the [YouTube video](https://www.youtube.com/watch?v=_NMBl7dD_Xs).
 
 ## Gradle multi project integration
 - Via "Virtual root project" the gap to root project parts is closed _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
 - You can work on single gradle projects too, but the main focus of EGradle is to work on multi projects
+- There is a [YouTube video](https://www.youtube.com/watch?v=NM_8cePJGiI) describing the feature
 
 ## Validation
 ### Console output validation
