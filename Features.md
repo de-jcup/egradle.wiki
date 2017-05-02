@@ -43,7 +43,7 @@ _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradl
 ## Validation
 ### Console output validation
 Compile and evaluation errors shown in gradle console output are marked as problems with description
-_(see [Output validation help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/validation.html#output_validation))_
+_(see [Output validation help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/validation.html#output_validation))_. There is also a [YouTube video](https://www.youtube.com/watch?v=J1_HEmAWOe0) available.
 
 ### Syntax validation
 Groovy syntax errors (means parse errors) are automatically handled by EGradle editor _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
