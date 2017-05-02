@@ -32,11 +32,13 @@ _(see [Launch gradle help page](https://rawgit.com/de-jcup/egradle/master/egradl
 - JUnit tests can be directly executed by gradle inside IDE with automatic import into JUnit View. Also all current existing JUnit-Report results can be imported by one single click _(see [JUnit-Integration help page)](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/junit-integration.html))_
  
   You can also look at the [YouTube video](https://www.youtube.com/watch?v=_NMBl7dD_Xs).
+- Existing Junit tests results from a build (even while build is running) can be quick imported to eclipse by one click - see [YouTube video](https://www.youtube.com/watch?v=2qMDwd-SSh8).
 
 ## Gradle multi project integration
-- Via "Virtual root project" the gap to root project parts is closed _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_
+- Via "Virtual root project" the gap to root project parts is closed _(see [Virtual root project help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/virtual_root_project.html))_. There is also a [YouTube video](https://www.youtube.com/watch?v=NM_8cePJGiI) available describing the feature.
+
+
 - You can work on single gradle projects too, but the main focus of EGradle is to work on multi projects
-- There is a [YouTube video](https://www.youtube.com/watch?v=NM_8cePJGiI) describing the feature
 
 ## Validation
 ### Console output validation
