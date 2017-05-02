@@ -1,5 +1,5 @@
 ## Documentation
-Inside EGradle a complete eclipse help is contained.
+Inside EGradle a complete eclipse help is contained - see [YouTube video](https://www.youtube.com/watch?v=m0Lt328q2SE).
 
 > If you are couriuos you can show a [preview](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/toc.html) of the current eclipse help on master branch (development).  External links (e.g. to gradle website ) are not working in the html preview.
 
