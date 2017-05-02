@@ -17,7 +17,7 @@ Please look into [Features overview](https://github.com/de-jcup/egradle/wiki/Fea
 Please look into [Release history](https://github.com/de-jcup/egradle/wiki/Releases#release-history)
 
 ### What does it need to run?
-- >= Eclipse Neon
+- Eclipse Neon (or newer)
 - Java 8
 
 ### Which License has EGradle?
