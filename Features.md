@@ -1,6 +1,7 @@
 # Overview of EGradle features
 > Some of the features described here, can be in current development. If you want to have
 > an exact state of your features, please refer integrated EGradle eclipse help of your installation!
+> (see https://www.youtube.com/watch?v=m0Lt328q2SE )
 
 ## Gradle editor 
 EGradle contains an Editor with 
