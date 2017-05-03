@@ -35,7 +35,7 @@ Former update URL https://raw.githubusercontent.com/de-jcup/egradle/master/egrad
 has some technical problems. 
 To avoid this and to increase performance, a new update site was established with version 1.2.1: https://dl.bintray.com/de-jcup/egradle/ . Update site is changed at eclipse marketplace. If you have
 such problems, either update your "Available Software Sites" entry for EGradle, or do an uninstallation of EGradle and
-install fresh from eclipse marketplace.
+install fresh from eclipse marketplace. With 1.3.1 the old update site was removed.
 
 
 ### Why does the editor only show syntax errors on the fly but compile and evaluation errors only on gradle executions?
