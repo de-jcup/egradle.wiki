@@ -16,11 +16,12 @@ EGradle contains an Editor with
 - Parse error handling
 - ...
 
-
 _(see [Editor help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/editor.html))_
+
 ## Execute Gradle tasks
 ### Quick launch dialog
-When pressing `CTRL+SHIFT+#` a quick launch dialog appears, where you can execute simple tasks directly. 
+When pressing `CTRL+ALT+SHIFT+END` a quick launch dialog appears, where you can execute simple tasks directly.
+_(see [Quick launch help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/launch_gradle.html#quick_launch))_
 ### Launch configurations
 For more specialized or recurring task executions, EGradle supports own launch configurations where you can 
 - Define wanted subproject (optional)
