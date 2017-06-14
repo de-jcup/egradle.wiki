@@ -41,8 +41,10 @@ install fresh from eclipse marketplace. With 1.3.1 the old update site was remov
 ### Why does the editor only show syntax errors on the fly but compile and evaluation errors only on gradle executions?
 EGradle editor parses its document and handles parser errors on the fly. But compile or evaluations errors depends on runtime environment (gradle, groovy, OS). This can only handled correctly by calling real gradle. So if you want this benefits, simply call your gradle commands from EGradle UI and compile / evaluation errors will appear in editor as well.
 
-### I am interested into EGradle editor but I am using another IDE
-With EGradle 2.0 the editor will become available also as standalone eclipse feature, so it can be used also by other eclipse integrations as well. There will be also some API to adopt on special features -e.g. variable resolving for linking to files.
+### I am interested in EGradle Editor but I am using another IDE
+With EGradle 2.0 the editor became available also as standalone eclipse feature, so it can be used also by other eclipse integrations as well. There will be also some API to adopt on special features -e.g. variable resolving for linking to files.
+#### The hyperlinking for "${rootproject.projectDir}..."is not working in Editor
+When using another IDE than EGradle but using EGradle Editor the IDE has to provide variable information by an provider. If the IDE does not support such a provider the editor cannot hyperlink. See https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/api_guide/variable_provider.html).
 
 ### What restrictions has EGradle?
 - Only one active gradle root project possible at same time
