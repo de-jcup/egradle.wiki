@@ -2,7 +2,9 @@
 > Some of the features described here, can be in current development. If you want to have
 > an exact state of your features, please refer integrated EGradle eclipse help of your installation!
 > See [YouTube video](https://www.youtube.com/watch?v=m0Lt328q2SE).
-
+## New project wizard 
+The wizard enables you to create multi or single gradle projects suitable for eclipse out of the box in a few seconds. Because the wizard uses a simple template approach it's very easy to create own templates.
+_(see [New project wizard help page](https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/user_guide/new_project_wizard.html))_
 ## Gradle editor 
 EGradle contains an Editor with 
 - Syntax highlighting (customizable)
