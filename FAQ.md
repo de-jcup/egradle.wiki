@@ -26,6 +26,9 @@ EGradle is under Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0)
 ### I see no build folder - where is it?
 You must execute a gradle task before, so build folders will be created. If build folders are not shown after task is done, the project has to be refreshed manually. Prior to EGradle 1.3.1 the import did not execute `assemble `so no build folders were created automatically.
 
+### My working sets do no longer contain my gradle projects after reimport?
+Prior to EGradle 2.1.0 projects already defined at workingsets where removed on re-import. Update to >=2.1.0 and you no longer got this problem.
+
 ### I get no updates from Eclipse Marketplace - how can I fix this?
 - Check your proxy configurations working (simply try to open Eclipse Marketplace integration, when it works fine, otherwise change your proxy settings in preferences)
 - Search for 'egradle' inside Eclipse Marketplace - look at the announced version. If it has a higher version number than your installed one, normally a Help->Check for updates should install the update. If this does not work, please uninstall EGradle (Help->Installation Details->Installed Software + select "EGradle" + Uninstall...) and do a fresh install in Eclipse Marketplace
