@@ -1,4 +1,5 @@
 * [Home](https://github.com/de-jcup/egradle/wiki)
+* [Help](https://github.com/de-jcup/egradle/wiki/Help)
 * [FAQ](https://github.com/de-jcup/egradle/wiki/FAQ)
 * [Features](https://github.com/de-jcup/egradle/wiki/Features)
   * [New project wizard](https://github.com/de-jcup/egradle/wiki/Features#new-project-wizard)
