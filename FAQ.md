@@ -1,4 +1,19 @@
 ### Why EGradle?
+#### History
+2016 by team at work decided to use gradle as build system for our big enterprise project. So we tried out different IDE implementations (for eclipse) and became frustrated when often having problems when using console and eclipse in parallel. For example: Sometimes the workspace was full destroyed and parts did no longer work etc. 
+
+I just wanted to have a simple integration of the most needed parts for development: 
+- a good editor, 
+- unit tests should be executable in eclipse style but should be executed by gradle
+- have full access to build results
+- launch-configurations
+- some validation, 
+- information about build problems 
+- ... 
+
+This was the time I started the development of my own plugin: EGradle.
+
+#### What does EGradle do different to other IDEs ?
 There are other gradle integrations for Eclipse (Gradle IDE, Buildship, ...). So why just another one?
 EGradle does it in another way than other integrations:
 - Console world and Eclipse world are same.
