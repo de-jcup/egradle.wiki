@@ -1,9 +1,10 @@
 ### Why EGradle?
 #### History
-2016 by team at work decided to use gradle as build system for our big enterprise project. So we tried out different IDE implementations (for eclipse) and became frustrated when often having problems when using console and eclipse in parallel. For example: Sometimes the workspace was full destroyed and parts did no longer work etc. 
+2016 my team (at work) decided to migrate our existing big enterprise project ant build to gradle. So we tried out different IDE implementations (for eclipse) and became frustrated when often having problems when using console and eclipse in parallel (e.g. a `gradlew cleanEclipse eclipse` did destroy the existing workspace because the used eclipse integrations did not define eclipse projects in gradle way but by their own which were not created in same way by gradle ... ) 
 
 I just wanted to have a simple integration of the most needed parts for development: 
 - a good editor, 
+- console and eclipse should not battle each other...
 - unit tests should be executable in eclipse style but should be executed by gradle
 - have full access to build results
 - launch-configurations
