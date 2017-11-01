@@ -9,7 +9,7 @@ I just wanted to have a simple integration of the most needed parts for developm
 - have full access to build results
 - launch-configurations
 - some validation, 
-- information about build problems 
+- information about build problems - with direct error markup in editor
 - ... 
 
 This was the time I started the development of my own plugin: EGradle.
