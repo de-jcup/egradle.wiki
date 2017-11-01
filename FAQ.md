@@ -13,7 +13,7 @@ I just wanted to have a simple integration of the most needed parts for developm
 
 This was the time I started the development of my own plugin: EGradle.
 
-#### What does EGradle do different to other IDEs ?
+#### What does EGradle do different than other IDEs ?
 There are other gradle integrations for Eclipse (Gradle IDE, Buildship, ...). So why just another one?
 EGradle does it in another way than other integrations:
 - Console world and Eclipse world are same.
