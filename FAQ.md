@@ -75,3 +75,9 @@ When using another IDE than EGradle but using EGradle Editor the IDE has to prov
 - [YouTube EGradle page](https://www.youtube.com/channel/UCvzi4jCPdEw-u6x1WwdKoLA)
 - Call "Check for updates" in your eclipse installation or open the Eclipse market place 
 
+### Why do I see wrong characters inside eclipse console on gradle execution?
+EGradle suppports only `UTF-8` output. (The projects created by EGradle new project wizard are all automatically setup with UTF-8.)
+#### Reasons for wrong output
+- maybe you saved your files in another encoding than `UTF-8`
+_(which I would not do because you always got i18n issues when not using UTF-8 which is nowaday the defacto standard)_
+- Another option is that something you are executing from gradle does another encoding by itself (e.g. a windows exe). 
