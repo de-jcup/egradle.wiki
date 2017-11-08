@@ -62,6 +62,10 @@ EGradle editor parses its document and handles parser errors on the fly. But com
 
 ### I am interested in EGradle Editor but I am using another IDE
 With EGradle 2.0 the editor became available also as standalone eclipse feature, so it can be used also by other eclipse integrations as well. There will be also some API to adopt on special features -e.g. variable resolving for linking to files.
+
+#### How to get the editor ?
+https://marketplace.eclipse.org/content/egradle-editor or use marketplace client and search for "EGradle"
+
 #### The hyperlinking for "${rootproject.projectDir}..."is not working in Editor
 When using another IDE than EGradle but using EGradle Editor the IDE has to provide variable information by an provider. If the IDE does not support such a provider the editor cannot hyperlink. See https://rawgit.com/de-jcup/egradle/master/egradle-plugin-main/html/api_guide/variable_provider.html).
 
