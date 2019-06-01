@@ -108,7 +108,7 @@ _(which I would not do because you always got i18n issues when not using UTF-8 w
 * Another option is that something you are executing from gradle does another encoding by itself (e.g. a windows exe).
 
 === Handling Proxy settings
-With EGradle 2.6.0 the GRADLE_USER_HOME environment is set to "$userHome" on every launch. So gradle.properties on user home will be recognized by wrapper etc. This is standard https://docs.gradle.org/current/userguide/build_environment.html#sec:accessing_the_web_via_a_proxy[ gradle way of handling proxies] and is more secure, because Eclipse does not show any credentials inside UI!
+With https://github.com/de-jcup/egradle/issues/360[EGradle 2.6.0 #360] the GRADLE_USER_HOME environment is set to "$userHome" on every launch. So gradle.properties on user home will be recognized by wrapper etc. This is standard https://docs.gradle.org/current/userguide/build_environment.html#sec:accessing_the_web_via_a_proxy[ gradle way of handling proxies] and is more secure, because Eclipse does not show any credentials inside UI!
 
 Example for `~/gradle.properties`
 ----
