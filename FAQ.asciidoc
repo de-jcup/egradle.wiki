@@ -1,4 +1,17 @@
 :toc:
+=== Upgrade problems when having Jenkins Editor installed
+Installation of EGradle is/was problematic when https://github.com/de-jcup/eclipse-jenkins-editor[Jenkins Editor]<1.6.0 was installed.
+
+With `Version 1.6.0` Jenkins Editor has become independent from EGradle installation.
+(See https://github.com/de-jcup/eclipse-jenkins-editor/milestone/12?closed=1[Milestone 1.6.0]) 
+
+So do following, when you have both plugins installed and having problems to upgrade EGralde:
+
+* Install newest Jenkins Editor plugin (>=1.6.0) by eclipse marketplace
+* After this is done, install new EGradle version
+* Done ...
+
+_You will never have those EGradle update problems after Jenkins Editor >1.6.x has been installed.
 
 === Why EGradle?
 
